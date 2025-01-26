@@ -91,4 +91,4 @@
 ---
 
 ## documentation
-[http://www.cs.man.ac.uk/~pjj/bnf/bnf.html](bnf)
+[bnf](http://www.cs.man.ac.uk/~pjj/bnf/bnf.html)
